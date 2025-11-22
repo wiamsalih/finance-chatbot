@@ -1,0 +1,6 @@
+flask
+flask-cors
+requests
+waitress
+farm-haystack
+faiss-cpu
